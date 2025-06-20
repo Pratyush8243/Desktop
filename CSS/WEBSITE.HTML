@@ -1,0 +1,453 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekart - India's Online Shopping Destination</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Custom CSS for additional styling */
+        .category-card:hover {
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            transform: scale(1.02);
+            transition: all 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header/Navbar -->
+    <header class="navbar bg-white sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-3">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="#" class="text-3xl font-bold text-blue-600">Ekart</a>
+                    <span class="ml-2 text-xs italic text-gray-500">The Indian Shopping App</span>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="flex-1 mx-8">
+                    <div class="relative">
+                        <input type="text" placeholder="Search for products, brands and more" 
+                            class="w-full py-2 px-4 border border-gray-300 rounded-sm focus:outline-none focus:border-blue-500">
+                        <button class="absolute right-0 top-0 h-full px-4 bg-blue-500 text-white rounded-r-sm">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Login/Signup -->
+                <div class="ml-4">
+                    <button class="bg-white text-blue-600 font-medium px-4 py-1 border border-blue-600 rounded-sm hover:bg-blue-50">
+                        Login
+                    </button>
+                </div>
+
+                <!-- More Options -->
+                <div class="ml-6 flex items-center space-x-6">
+                    <div class="dropdown relative">
+                        <button class="flex items-center space-x-2">
+                            <span>More</span>
+                            <i class="fas fa-chevron-down text-xs"></i>
+                        </button>
+                        <div class="dropdown-menu absolute hidden bg-white shadow-lg rounded-sm w-48 py-2 mt-2 right-0">
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-100">Notification Preferences</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-100">24x7 Customer Care</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-100">Advertise</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-100">Download App</a>
+                        </div>
+                    </div>
+                    <a href="#" class="flex items-center space-x-1">
+                        <i class="fas fa-shopping-cart text-blue-600 text-xl"></i>
+                        <span>Cart</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 mt-4">
+        <!-- Category Section -->
+        <section class="bg-white p-4 rounded-sm shadow-sm mb-6">
+            <div class="grid grid-cols-8 gap-4">
+                <!-- Category 1 -->
+                <div class="category-card text-center p-3 cursor-pointer">
+                    <div class="bg-blue-50 p-3 rounded-full w-14 h-14 mx-auto mb-2">
+                        <img src="https://rukminim1.flixcart.com/flap/128/128/image/29327f40e9c4d26b.png" 
+                            alt="Grocery" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm font-medium">Grocery</span>
+                </div>
+                
+                <!-- Category 2 -->
+                <div class="category-card text-center p-3 cursor-pointer">
+                    <div class="bg-blue-50 p-3 rounded-full w-14 h-14 mx-auto mb-2">
+                        <img src="https://rukminim1.flixcart.com/flap/128/128/image/22fddf3c7da4c4f4.png" 
+                            alt="Mobiles" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm font-medium">Mobiles</span>
+                </div>
+                
+                <!-- Other categories (repeating same pattern) -->
+                <div class="category-card text-center p-3 cursor-pointer">
+                    <div class="bg-blue-50 p-3 rounded-full w-14 h-14 mx-auto mb-2">
+                        <img src="https://rukminim1.flixcart.com/flap/128/128/image/c12afc017e6f24cb.png" 
+                            alt="Fashion" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm font-medium">Fashion</span>
+                </div>
+                
+                <div class="category-card text-center p-3 cursor-pointer">
+                    <div class="bg-blue-50 p-3 rounded-full w-14 h-14 mx-auto mb-2">
+                        <img src="https://rukminim1.flixcart.com/flap/128/128/image/69c6589653afdb9a.png" 
+                            alt="Electronics" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm font-medium">Electronics</span>
+                </div>
+                
+                <div class="category-card text-center p-3 cursor-pointer">
+                    <div class="bg-blue-50 p-3 rounded-full w-14 h-14 mx-auto mb-2">
+                        <img src="https://rukminim1.flixcart.com/flap/128/128/image/ab7e2b022a4587dd.jpg" 
+                            alt="Home" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm font-medium">Home</span>
+                </div>
+                
+                <div class="category-card text-center p-3 cursor-pointer">
+                    <div class="bg-blue-50 p-3 rounded-full w-14 h-14 mx-auto mb-2">
+                        <img src="https://rukminim1.flixcart.com/flap/128/128/image/0ff199d1bd27eb98.png" 
+                            alt="Appliances" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm font-medium">Appliances</span>
+                </div>
+                
+                <div class="category-card text-center p-3 cursor-pointer">
+                    <div class="bg-blue-50 p-3 rounded-full w-14 h-14 mx-auto mb-2">
+                        <img src="https://rukminim1.flixcart.com/flap/128/128/image/71050627a56b4693.png" 
+                            alt="Travel" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm font-medium">Travel</span>
+                </div>
+                
+                <div class="category-card text-center p-3 cursor-pointer">
+                    <div class="bg-blue-50 p-3 rounded-full w-14 h-14 mx-auto mb-2">
+                        <img src="https://rukminim1.flixcart.com/flap/128/128/image/dff3f7adcf3a90c6.png" 
+                            alt="Toys" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm font-medium">Toys</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hero Banner -->
+        <section class="mb-6">
+            <div class="relative">
+                <img src="https://rukminim1.flixcart.com/flap/3376/560/image/117a2fb8049346e4.jpg" 
+                    alt="Deals of the Day" class="w-full rounded-sm">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent h-20"></div>
+            </div>
+        </section>
+
+        <!-- Deals of the Day -->
+        <section class="bg-white p-4 rounded-sm shadow-sm mb-6">
+            <div class="flex items-center justify-between mb-4">
+                <h2 class="text-xl font-medium">Deals of the Day</h2>
+                <a href="#" class="text-blue-600 font-medium">VIEW ALL</a>
+            </div>
+            
+            <div class="grid grid-cols-6 gap-4">
+                <!-- Product 1 -->
+                <div class="product-card bg-white p-3 border border-gray-100 rounded-sm cursor-pointer">
+                    <div class="h-40 mb-2">
+                        <img src="https://rukminim1.flixcart.com/image/312/312/xif0q/mobile/5/s/g/-original-imagjuew5v8zvpcj.jpeg" 
+                            alt="iPhone 13" class="h-full w-full object-contain">
+                    </div>
+                    <h3 class="text-sm font-medium mb-1 text-gray-700 truncate">APPLE iPhone 13 (Midnight, 128 GB)</h3>
+                    <div class="flex items-center mb-1">
+                        <span class="text-sm font-bold">₹54,999</span>
+                        <span class="text-xs text-gray-500 line-through ml-2">₹59,900</span>
+                        <span class="text-xs text-green-600 font-medium ml-2">8% off</span>
+                    </div>
+                    <div class="text-xs text-gray-500">Free delivery</div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card bg-white p-3 border border-gray-100 rounded-sm cursor-pointer">
+                    <div class="h-40 mb-2">
+                        <img src="https://rukminim1.flixcart.com/image/312/312/xif0q/computer/a/t/a/15-ec1785ax-gaming-laptop-hp-original-imagg7bngyf5gggh.jpeg" 
+                            alt="HP Laptop" class="h-full w-full object-contain">
+                    </div>
+                    <h3 class="text-sm font-medium mb-1 text-gray-700 truncate">HP Victus AMD Ryzen 5 5600H 15.6(39.6cm) Gaming Laptop</h3>
+                    <div class="flex items-center mb-1">
+                        <span class="text-sm font-bold">₹49,990</span>
+                        <span class="text-xs text-gray-500 line-through ml-2">₹64,990</span>
+                        <span class="text-xs text-green-600 font-medium ml-2">23% off</span>
+                    </div>
+                    <div class="text-xs text-gray-500">Free delivery</div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card bg-white p-3 border border-gray-100 rounded-sm cursor-pointer">
+                    <div class="h-40 mb-2">
+                        <img src="https://rukminim1.flixcart.com/image/312/312/l2m78280/mixer-grinder-juicer/k/n/s/classic-750-w-04-smith-original-imagdzhm3xmatu3v.jpeg" 
+                            alt="Mixer Grinder" class="h-full w-full object-contain">
+                    </div>
+                    <h3 class="text-sm font-medium mb-1 text-gray-700 truncate">Smith Mixer Grinder 750W 4 Jars (Black)</h3>
+                    <div class="flex items-center mb-1">
+                        <span class="text-sm font-bold">₹2,295</span>
+                        <span class="text-xs text-gray-500 line-through ml-2">₹2,999</span>
+                        <span class="text-xs text-green-600 font-medium ml-2">23% off</span>
+                    </div>
+                    <div class="text-xs text-gray-500">Free delivery</div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card bg-white p-3 border border-gray-100 rounded-sm cursor-pointer">
+                    <div class="h-40 mb-2">
+                        <img src="https://rukminim1.flixcart.com/image/312/312/xif0q/television/e/t/3/43s5403-in02-realme-original-imagg79kbhhtqenn.jpeg" 
+                            alt="Smart TV" class="h-full w-full object-contain">
+                    </div>
+                    <h3 class="text-sm font-medium mb-1 text-gray-700 truncate">realme 108 cm (43 inch) Full HD LED Smart TV</h3>
+                    <div class="flex items-center mb-1">
+                        <span class="text-sm font-bold">₹24,999</span>
+                        <span class="text-xs text-gray-500 line-through ml-2">₹31,999</span>
+                        <span class="text-xs text-green-600 font-medium ml-2">21% off</span>
+                    </div>
+                    <div class="text-xs text-gray-500">Free delivery</div>
+                </div>
+                
+                <!-- Product 5 -->
+                <div class="product-card bg-white p-3 border border-gray-100 rounded-sm cursor-pointer">
+                    <div class="h-40 mb-2">
+                        <img src="https://rukminim1.flixcart.com/image/312/312/xif0q/headphone/u/s/u/-original-imaggurnfnysxarg.jpeg" 
+                            alt="Headphones" class="h-full w-full object-contain">
+                    </div>
+                    <h3 class="text-sm font-medium mb-1 text-gray-700 truncate">boAt Rockerz 550 Over Ear Headphones with Mic</h3>
+                    <div class="flex items-center mb-1">
+                        <span class="text-sm font-bold">₹1,799</span>
+                        <span class="text-xs text-gray-500 line-through ml-2">₹4,990</span>
+                        <span class="text-xs text-green-600 font-medium ml-2">63% off</span>
+                    </div>
+                    <div class="text-xs text-gray-500">Free delivery</div>
+                </div>
+                
+                <!-- Product 6 -->
+                <div class="product-card bg-white p-3 border border-gray-100 rounded-sm cursor-pointer">
+                    <div class="h-40 mb-2">
+                        <img src="https://rukminim1.flixcart.com/image/312/312/xif0q/mobile/v/h/5/-original-imaghkvuhzwg3zef.jpeg" 
+                            alt="OnePlus Phone" class="h-full w-full object-contain">
+                    </div>
+                    <h3 class="text-sm font-medium mb-1 text-gray-700 truncate">OnePlus Nord 2T 5G (Jade Fog, 128 GB)</h3>
+                    <div class="flex items-center mb-1">
+                        <span class="text-sm font-bold">₹24,999</span>
+                        <span class="text-xs text-gray-500 line-through ml-2">₹28,999</span>
+                        <span class="text-xs text-green-600 font-medium ml-2">13% off</span>
+                    </div>
+                    <div class="text-xs text-gray-500">Free delivery</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Offers -->
+        <section class="bg-white p-4 rounded-sm shadow-sm mb-6">
+            <div class="flex items-center justify-between mb-4">
+                <h2 class="text-xl font-medium">Top Offers</h2>
+                <a href="#" class="text-blue-600 font-medium">VIEW ALL</a>
+            </div>
+            
+            <div class="grid grid-cols-5 gap-4">
+                <!-- Offer 1 -->
+                <div class="product-card bg-white p-3 border border-gray-100 rounded-sm cursor-pointer">
+                    <div class="h-28 mb-2 relative overflow-hidden">
+                        <img src="https://rukminim1.flixcart.com/fk-p-flap/278/278/image/6f8b85ed75402fec.jpg" 
+                            alt="Fashion Offer" class="h-full w-full object-cover">
+                    </div>
+                    <h3 class="text-sm font-medium mb-1 text-gray-700 truncate">Min 50% Off | Premium Styles</h3>
+                    <div class="text-xs text-gray-500">Spring Collection</div>
+                </div>
+                
+                <!-- Offer 2 -->
+                <div class="product-card bg-white p-3 border border-gray-100 rounded-sm cursor-pointer">
+                    <div class="h-28 mb-2 relative overflow-hidden">
+                        <img src="https://rukminim1.flixcart.com/fk-p-flap/278/278/image/40ebeaf4aabe3d34.jpg" 
+                            alt="Electronics Offer" class="h-full w-full object-cover">
+                    </div>
+                    <h3 class="text-sm font-medium mb-1 text-gray-700 truncate">Starting ₹49 | Electronics</h3>
+                    <div class="text-xs text-gray-500">Best Offers</div>
+                </div>
+                
+                <!-- Offer 3 -->
+                <div class="product-card bg-white p-3 border border-gray-100 rounded-sm cursor-pointer">
+                    <div class="h-28 mb-2 relative overflow-hidden">
+                        <img src="https://rukminim1.flixcart.com/fk-p-flap/278/278/image/2a63e69e4f508f35.jpg" 
+                            alt="Mobile Offer" class="h-full w-full object-cover">
+                    </div>
+                    <h3 class="text-sm font-medium mb-1 text-gray-700 truncate">Up to 60% Off | Mobiles</h3>
+                    <div class="text-xs text-gray-500">Best Sellers</div>
+                </div>
+                
+                <!-- Offer 4 -->
+                <div class="product-card bg-white p-3 border border-gray-100 rounded-sm cursor-pointer">
+                    <div class="h-28 mb-2 relative overflow-hidden">
+                        <img src="https://rukminim1.flixcart.com/fk-p-flap/278/278/image/0d20b8c258b4e9f4.jpg" 
+                            alt="Home Offer" class="h-full w-full object-cover">
+                    </div>
+                    <h3 class="text-sm font-medium mb-1 text-gray-700 truncate">From ₹99 | Home Makeover</h3>
+                    <div class="text-xs text-gray-500">Top Deals</div>
+                </div>
+                
+                <!-- Offer 5 -->
+                <div class="product-card bg-white p-3 border border-gray-100 rounded-sm cursor-pointer">
+                    <div class="h-28 mb-2 relative overflow-hidden">
+                        <img src="https://rukminim1.flixcart.com/fk-p-flap/278/278/image/39cd538988b6e4e2.jpg" 
+                            alt="Beauty Offer" class="h-full w-full object-cover">
+                    </div>
+                    <h3 class="text-sm font-medium mb-1 text-gray-700 truncate">Min 70% Off | Beauty Bestsellers</h3>
+                    <div class="text-xs text-gray-500">Summer Essentials</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white pt-8 pb-4 border-t border-gray-200">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-4 gap-8 mb-8">
+                <!-- Column 1 -->
+                <div>
+                    <h3 class="text-gray-800 font-medium mb-4">ABOUT</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">Contact Us</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">About Us</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">Careers</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">Ekart Stories</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">Press</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 2 -->
+                <div>
+                    <h3 class="text-gray-800 font-medium mb-4">HELP</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">Payments</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">Shipping</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">Cancellation & Returns</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">FAQ</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">Report Infringement</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 3 -->
+                <div>
+                    <h3 class="text-gray-800 font-medium mb-4">POLICY</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">Return Policy</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">Terms Of Use</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">Security</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">Privacy</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-blue-600 text-sm">Sitemap</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 4 -->
+                <div>
+                    <h3 class="text-gray-800 font-medium mb-4">SOCIAL</h3>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="text-gray-600 hover:text-blue-600 text-xl"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-gray-600 hover:text-blue-600 text-xl"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-600 hover:text-blue-600 text-xl"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="text-gray-600 hover:text-blue-600 text-xl"><i class="fab fa-instagram"></i></a>
+                    </div>
+                    <div class="text-sm text-gray-600">
+                        <p>Mail Us:<br>Ekart Internet Private Limited, Buildings Alyssa, Begonia & Clove Embassy Tech Village, Bangalore, India</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-200 pt-4 flex items-center justify-between">
+                <div class="text-sm text-gray-500">
+                    <i class="fas fa-briefcase mr-2"></i> Become a Seller
+                </div>
+                <div class="text-sm text-gray-500">
+                    <i class="fas fa-star mr-2"></i> Advertise
+                </div>
+                <div class="text-sm text-gray-500">
+                    <i class="fas fa-download mr-2"></i> Download App
+                </div>
+                <div class="text-sm text-gray-500">
+                    © 2023 Ekart Clone
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript functionality for cart and login
+        document.addEventListener('DOMContentLoaded', function() {
+            // Cart counter animation
+            const cartButton = document.querySelector('a[href="#"] i.fa-shopping-cart');
+            if (cartButton) {
+                cartButton.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    alert('Your cart is empty. Start shopping now!');
+                });
+            }
+            
+            // Login button functionality
+            const loginButton = document.querySelector('button.bg-white.text-blue-600');
+            if (loginButton) {
+                loginButton.addEventListener('click', function() {
+                    alert('Login/Signup popup would appear here in a real implementation.');
+                });
+            }
+            
+            // Product card click functionality
+            const productCards = document.querySelectorAll('.product-card');
+            productCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const productName = this.querySelector('h3').textContent;
+                    alert(`Viewing details for: ${productName}`);
+                });
+            });
+            
+            // Category card click functionality
+            const categoryCards = document.querySelectorAll('.category-card');
+            categoryCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const categoryName = this.querySelector('span').textContent;
+                    alert(`Browsing category: ${categoryName}`);
+                });
+            });
+            
+            // Search functionality
+            const searchInput = document.querySelector('input[type="text"]');
+            const searchButton = document.querySelector('button.bg-blue-500');
+            if (searchButton && searchInput) {
+                searchButton.addEventListener('click', function() {
+                    const searchTerm = searchInput.value;
+                    if (searchTerm.trim() !== '') {
+                        alert(`Searching for: ${searchTerm}`);
+                    } else {
+                        alert('Please enter a search term');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

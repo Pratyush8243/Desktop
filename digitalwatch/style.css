@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    font-family: 'Orbitron', sans-serif;
+}
+
+.watch {
+    color: #00ffcc;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 30px 60px;
+    font-size: 5vw;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #00ffcc, 0 0 40px #00ffcc44;
+    border: 2px solid #00ffcc;
+    transition: all 0.3s ease-in-out;
+}
+
+.watch:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px #00ffff, 0 0 60px #00ffff66;
+}
+
+@media (max-width: 768px) {
+    .watch {
+        font-size: 8vw;
+        padding: 20px 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .watch {
+        font-size: 10vw;
+        padding: 15px 30px;
+    }
+}
+
+/* Optional: Google Fonts link for Orbitron */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
