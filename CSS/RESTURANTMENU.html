@@ -123,36 +123,13 @@
        
     </section>
 
-    <section id="order" class="order-section">
-        <h2>Place Your Order</h2>
-        <form>
-            <input type="text" placeholder="Your Name" required>
-            <input type="text" placeholder="Delivery Address" required>
-            <select required>
-                <option value="">Select Item</option>
-                <option value="pizza">Cheese Pizza</option>
-                <option value="burger">Veg Burger</option>
-                <option value="pasta">Red Sauce Pasta</option>
-            </select>
+    
             <input type="number" placeholder="Quantity" required>
             <button type="submit">Submit Order</button>
         </form>
     </section>
 
-    <section id="payment" class="payment-section">
-        <h2>Make Payment</h2>
-        <form>
-            <input type="text" placeholder="Card Holder Name" required>
-            <input type="text" placeholder="Card Number" required>
-            <input type="text" placeholder="Expiry (MM/YY)" required>
-            <input type="text" placeholder="CVV" required>
-            <button type="submit">Pay Now</button>
-            <script>
-                document.querySelector('form').addEventListener('submit', function(event) {
-                    event.preventDefault();
-                    alert("Payment Successful!");
-                });
-            </script>
+    
         </form>
     </section>
 
